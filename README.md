@@ -127,4 +127,4 @@ The potential for this language to grow and expand is limitless. Each new root, 
 
 ### Still Interested?
 
-Go to the [docs](https://github.com/secdevlowe/Gemini-Unshackled/tree/main/docs) folder for the findings. 
+Go to the docs folder for the findings. 
